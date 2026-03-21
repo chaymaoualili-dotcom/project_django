@@ -2,7 +2,6 @@
 
 > Application web Django avec authentification, interface d'administration et template Bootstrap — FST Tanger | 2025/2026
 
-**🐛 Signaler un bug** · **💡 Demander une fonctionnalité**
 
 ---
 
@@ -122,7 +121,7 @@ Oualili Chayma
 github : @chaymaoaulili-dotcom
 
 - 🏫 Université Abdelmalek Essaadi — FST Tanger
-- 📚 LICENCE Génie Informatique
+- 📚 LICENCE IDAI
 - 👩‍🏫 Prof. Sara AHSAIN
 - 📅 2025/2026
 
