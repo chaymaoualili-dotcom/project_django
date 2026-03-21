@@ -43,8 +43,8 @@ Ce projet est une application web complète développée avec le framework **Dja
 
 ### 1. Cloner le dépôt
 ```bash
-git clone https://github.com/[TON_USERNAME]/[TON_REPO].git
-cd [TON_REPO]
+git clone https://github.com/chaymaoualili-dotcom/project_django.git
+cd project_django
 ```
 
 ### 2. Créer et activer l'environnement virtuel
